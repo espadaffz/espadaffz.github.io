@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://espadaffz.github.io/sitemap.xml
